@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HISTORY</title>
+    <link rel="shortcut icon" href="images/ZAINAB NO BG.png" type="image/x-icon">
+    <style>
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+
+  /*/////////////////////////////////////HEADER////////////////////////////*/
+  header{
+    display: flex;
+    flex-wrap: wrap;
+    background-color:darkolivegreen;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 5px solid white;
+
+
+  }
+
+
+          nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    background-color:darkolivegreen;
+
+        }
+
+
+
+
+  nav ul li {
+  position: relative;
+            margin-left: 60px;
+      list-style: none;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.4s ease;
+
+}
+
+        a{
+    text-decoration: none;
+    color: white;
+    transition: 0.4s ease;
+
+}
+
+    a :hover {
+    color: black
+    }
+
+
+
+nav ul li ul.dropdown {
+  display: none;
+  position: absolute;
+  background-color: darkolivegreen;
+  padding: 10px;
+  width: 250px;
+  text-align: center;
+  border: 1px solid white;
+}
+
+nav ul li:hover ul.dropdown {
+  display: block;
+      color: black
+
+}
+
+nav ul li ul.dropdown li {
+  margin-left: 0;
+  padding: 10px;
+  border-bottom: 1px solid white;
+}
+
+nav ul li ul.dropdown li:last-child {
+  border-bottom: none;
+}
+
+nav ul li ul.dropdown li a {
+  color: white;
+  transition: 0.4s ease;
+}
+
+nav ul li ul.dropdown li a:hover {
+  color: black;
+}
+
+                  /*///////////////////////////////////////////brief history/////////////////////////////////////////////*/
+
+                      .welcoming{
+        font-size: 36px;
+        font-family: ;
+        letter-spacing: 5px;
+        word-spacing: 10px;
+        text-transform: uppercase;
+
+    }
+
+
+.brief-history{
+      background-image:  url(images/bg2.jpeg);
+
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+}
+
+.himage{
+  background-color: darkolivegreen;
+  width: 250px;
+  border-radius: 50%;
+  margin: 30px;
+  animation-name: himage;
+  animation-duration: 5s;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: nor;
+}
+
+.himage:hover{
+  background-color: white;
+  animation-play-state: paused;
+}
+
+@keyframes himage{
+         0%{
+
+         }
+
+         50%{
+                scale: 1.5;
+                transform: rotate(0);
+            }
+         100%{
+                transform: rotate(360deg);
+                background-color: white;
+         }
+
+}
+.htext{
+      font-size: 20px;
+      font-family: 'Times New Roman', Times, serif;
+}
+
+
+.rm{
+  background-color: black;
+  border: 2px solid white;
+  border-radius: 30%;
+  text-align: center;
+  width: 170px;
+  height: 30px;
+  font-weight: bold;
+    margin-bottom: 20px;
+
+}
+.rm:hover{
+  background-color: white;
+  color: darkolivegreen;
+    border: 2px solid black;
+}
+a{
+    text-decoration: none;
+}
+
+
+
+
+
+/*////////////////////////////////foooter/////////////////////////////////////*/
+
+
+.footer {
+  background-color: darkgreen;
+  padding: 40px 100px 40px 100px;
+  color: #fff;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-column {
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.copy-developed{
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+.social-media-links {
+  margin-top: 20px;
+}
+
+.social-media-links a {
+  margin-right: 10px;
+  color: #fff;
+  font-size: 24px;
+}
+
+    </style>
+</head>
+
+
+<body>
+<!-------------------------------------------HEADER-------------------------------------------->
+<header>
+  <nav>
+    <ul>
+      <a href="index.html"><img src="images/ZAINAB NO BG.png" alt="ZAINAB JAFAR IMAGE" width="70px"></a>
+      <a href="index.html"><li>HOME</li></a>
+      <li>QURAN           
+        <ul class="dropdown">
+          <li><a href="#">All About the Quran</a></li>
+          <li><a href="Full Quran.html">Full Quran</a></li>
+          <li><a href="#">Full Quran-Tafseer</a></li>
+        </ul>
+      </li>
+      <li>RAMADAN-TAFSEER                
+        <ul class="dropdown">
+          <li><a href="Ramadan Tafseers 2025.html">2025</a></li>
+          <li><a href="#">2024</a></li>
+          <li><a href="#">2023</a></li>
+          <li><a href="#">See More</a></li>
+        </ul>
+      </li>
+      <a href=""><li>LECTURES</li></a>
+      <a href=""><li>BOOKS</li></a>
+      <a href="history.html"><li>HISTORY</li></a>
+      <a href="donat.html"><li>DONAT</li></a>
+      <a href="index.html"><img src="images/KABA LOGO.png" alt="KABA LOGO" width="70px" style="margin-left: 20px;"></a>
+    </ul>
+  </nav>
+</header>
+
+
+
+
+
+    
+
+        <!---//////////////////////////////brif history////////////////////////////////////////---->
+
+<section class="brief-history">
+   <marquee style="color: white; text-align: center; <!---background-color: darkolivegreen;---> font-weight: bolder;" scrollamount="10" scrolldelay="0" class="welcoming" behavior="scroll" direction="left">
+brief history of zainab ja'afar mahmud adam 
+</marquee>
+
+    <img src="images/ZAINAB NO BG.png" alt="ZAINAB JAFAR IMAGE" class="himage">
+    
+    <div style="<!----background-color: darkolivegreen;---> padding:40px 10px 40px 10px;  color: white;">
+    <div class="htext"><b style="font-size: 30px; text-decoration: 5px dotted black underline;
+">Who Is Zainab Ja’afar Mahmud Adam?</b><i><br> Biography, Career, and Legacy.</i><br><br>
+<b>Zainab Ja’afar Mahmud Adam</b> is a well-respected Islamic scholar from <i>Kano, Nigeria.</i> She was born and raised in a family deeply rooted in <b>Islamic teachings.</b>
+<br><br>
+
+
+<b> Her father </b><br>
+ <b>Sheikh Ja’afar Mahmud</b> <img src="images/passport 2.jpeg" width="100px" alt=""> was a famous scholar who taught her about <b>Islam</b> from a young age. He had a big influence on her life, and his teachings have helped shape who she is today.
+<br>
+When she was just <i>19 years old,</i> she lost her <i>father.</i> This was a very hard time for her. She felt a great responsibility to carry on his work and honor his legacy.
+<br>
+Even though she was young, she decided to take on this challenge. She dedicated herself to learning more about <b>Islam</b> and worked hard to continue what her father had started.
+<br>
+This loss motivated her to become a strong and knowledgeable scholar in her own right. <br>
+center of her life. Her marriage is important to her, and she works hard to make sure her personal life is strong and stable.
+<br>
+This balance between her work and family life shows others that it is possible to follow their dreams while also taking care of their loved ones.
+<br><br>
+
+
+<b>Leading Women in Her Community</b><br>
+In addition to her work as a scholar, <b>Zainab</b> is also a leader among women.<img src="images/zainab image 2.jpg" width="100px" alt=""> She is the <b>Amira, or leader, of the NISA’U SUNNAH Kano chapter.</b>
+<br>
+This group focuses on supporting women and helping them learn more about Islam. As a leader, <b>Zainab</b> encourages women to seek knowledge and grow in their faith. She believes that <i>education and faith are important for all women.</i>
+<br>
+Through her work with <b>NISA’U SUNNAH, Zainab</b> supports women in her community, helping them to feel empowered and respected.
+<br>
+She creates a safe space where women can ask questions, learn, and grow together. <b>Zainab</b> wants all women to feel confident in their faith and to know that they can make a difference in the world.
+<br><br>
+
+
+<b>An Inspiring Figure</b><br>
+<b>Zainab Ja’afar Mahmud Adam</b> is an inspiration to many people.<img src="images/zainab 3.jpg" width="100px" alt=""> Her life shows the power of faith, resilience, and dedication.
+<br>
+She has faced many challenges, especially after losing her <i>father,</i> but she never gave up. Instead, <i>she turned these challenges into motivation, working hard to become a respected scholar and leader.</i>
+<br>
+<b>Today,</b> She is a role model for women who want to learn about <b>Islam</b> and make a positive impact in their communities. Her story shows that, with determination, it is possible to achieve great things.
+<br>
+She continues to inspire people by spreading knowledge, supporting her community, and staying true to her <b>beliefs.</b>
+<br><br>
+
+
+<b>Leaving a Legacy</b><br>
+<b>Zainab’s</b> work is more than just her career;<img src="images/zainab image.jpg" width="100px" alt=""> it is her way of honoring her <i>father’s</i> legacy and passing down the teachings of <b>Islam</b> to the next generation. Her dedication to <b>Islam scholarship,</b> her role as a wife, and her work with women in her community highlight the different aspects of her life.
+<br>
+<b>Through her efforts,</b> She has become a symbol of strength, knowledge, and faith. She continues to inspire others to live meaningful lives, full of purpose and faith.
+<br>
+<b><i>For many,</i></b> <b>Zainab Ja’afar Mahmud Adam</b> is a reminder that, with faith and dedication, we can overcome any obstacle and make a difference in the world.
+<br> <button class="rm"><a href="index.html" style="color:darkolivegreen;">Click Here To Go Home</a></button>
+
+</div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-----------////////////////////////////////footer///////////////////////////////////////////-->
+
+        <footer class="footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <p>001 JD.TECH Plaza Kano Nigeria</p>
+        <p>Phone: +234-8120-317268</p>
+        <p>Email: info@jd.tech.com</p>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul>
+          <li><a href="#" target="_blank">Twitter</a></li>
+          <li><a href="#" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">Whatsapp</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Important Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="                        
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="copy-developed">
+    <p>&copy; 2023 Zainab Ja'afar Mahmud Adam Library. All rights reserved  </p>
+      <p>Develop and Maintained by <a href="">JD.TECH</a></p>
+      <div class="social-media-links">
+        <a href="#" target="_blank"><i class="fa fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fa fa-instagram"></i></a>
+      </div>
+  
+  </div>
+</footer>
+
+
+</body>
+</html>

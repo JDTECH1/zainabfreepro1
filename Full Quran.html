@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Quran</title>
+    <link rel="shortcut icon" href="images/ZAINAB NO BG.png" type="image/x-icon">
+    <style>
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+
+  /*/////////////////////////////////////HEADER////////////////////////////*/
+  header{
+    display: flex;
+    flex-wrap: wrap;
+    background-color:darkolivegreen;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 5px solid white;
+
+
+  }
+
+
+          nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    background-color:darkolivegreen;
+
+        }
+
+
+
+
+  nav ul li {
+  position: relative;
+            margin-left: 60px;
+      list-style: none;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.4s ease;
+
+}
+
+        a{
+    text-decoration: none;
+    color: white;
+    transition: 0.4s ease;
+
+}
+
+    a :hover {
+    color: black
+    }
+
+
+
+nav ul li ul.dropdown {
+  display: none;
+  position: absolute;
+  background-color: darkolivegreen;
+  padding: 10px;
+  width: 250px;
+  text-align: center;
+  border: 1px solid white;
+}
+
+nav ul li:hover ul.dropdown {
+  display: block;
+      color: black
+
+}
+
+nav ul li ul.dropdown li {
+  margin-left: 0;
+  padding: 10px;
+  border-bottom: 1px solid white;
+}
+
+nav ul li ul.dropdown li:last-child {
+  border-bottom: none;
+}
+
+nav ul li ul.dropdown li a {
+  color: white;
+  transition: 0.4s ease;
+}
+
+nav ul li ul.dropdown li a:hover {
+  color: black;
+}
+
+
+
+              /*///////////////////////////////////////////HEROn SEction/////////////////////////////////////////////*/
+          .hero {
+    background-image:  url(images/bgimg\ \(13\).jpg);
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.);
+    padding: 2em;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.herebtn {
+    /*background-color: #786C3B;*/
+    background-color: darkolivegreen;
+    color: #FFFFFF;
+    border: 3px solid black;
+    border-radius: 10px 0 10px 0;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.herebtn:hover {
+    background-color: #2E865F;
+}
+        
+
+.search{
+   width: 500px;
+   padding: 10px;
+   border-radius: 15px;
+  border: 3px solid darkolivegreen;
+  font-size: 20px;
+}
+
+
+
+
+              /*///////////////////////////////////////////SEction/////////////////////////////////////////////*/
+
+
+        section{
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #F5F5DC;
+            justify-content: center;
+            text-align: center;
+            color: darkolivegreen;
+            
+        }
+        audio{
+        }
+        .Audio-container{
+            background-color: #fff;
+            padding: 10px;
+            margin: 20px;
+            border: 7px solid darkolivegreen;
+            border-radius: 20px;
+        }
+
+
+
+        /* Responsive design */
+@media (max-width: 1024px) {
+  .testimony-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .testimony-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+#download-all-btn{
+    background-color: darkolivegreen;
+    color: #fff;
+    padding: 15px;
+    margin-left: 45%;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 200px;
+    border: 5px solid #F5F5DC;
+    border-radius: 10px;
+    letter-spacing: 5px;
+        margin-bottom: 20px;
+        transition: 1s;
+
+}
+ #download-all-btn:hover{
+    background-color: #F5F5DC;
+    color: darkolivegreen;
+    padding: 15px;
+    margin-left: 45%;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 200px;
+    border: 5px solid darkolivegreen;
+    border-radius: 10px;
+    letter-spacing: 5px;
+}
+
+.download-btn{
+    background-color: darkolivegreen;
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    border: 3px solid #F5F5DC;
+    border-radius: 10px;
+    letter-spacing: 3px;
+    transition: 0.5s;
+}
+
+.download-btn:hover{
+    background-color: #F5F5DC;
+    color: darkolivegreen;
+    padding: 10px;
+    cursor: pointer;
+    border: 3px solid darkolivegreen;
+    border-radius: 10px;
+    letter-spacing: 3px;
+}
+
+
+
+
+/*/////////////////////////////////////////Footer////////////////////////////////////*/
+
+.footer {
+  background-color: darkgreen;
+  padding: 40px;
+  color: #fff;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-column {
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.copy-developed{
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+.social-media-links {
+  margin-top: 20px;
+}
+
+.social-media-links a {
+  margin-right: 10px;
+  color: #fff;
+  font-size: 24px;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+<!-------------------------------------------HEADER-------------------------------------------->
+<header>
+  <nav>
+    <ul>
+      <a href="index.html"><img src="images/ZAINAB NO BG.png" alt="ZAINAB JAFAR IMAGE" width="70px"></a>
+      <a href="index.html"><li>HOME</li></a>
+      <li>QURAN           
+        <ul class="dropdown">
+          <li><a href="#">All About the Quran</a></li>
+          <li><a href="Full Quran.html">Full Quran</a></li>
+          <li><a href="#">Full Quran-Tafseer</a></li>
+        </ul>
+      </li>
+      <li>RAMADAN-TAFSEER                
+        <ul class="dropdown">
+          <li><a href="Ramadan Tafseers 2025.html">2025</a></li>
+          <li><a href="#">2024</a></li>
+          <li><a href="#">2023</a></li>
+          <li><a href="#">See More</a></li>
+        </ul>
+      </li>
+      <a href=""><li>LECTURES</li></a>
+      <a href=""><li>BOOKS</li></a>
+      <a href="history.html"><li>HISTORY</li></a>
+      <a href="donat.html"><li>DONAT</li></a>
+      <a href="index.html"><img src="images/KABA LOGO.png" alt="KABA LOGO" width="70px" style="margin-left: 20px;"></a>
+    </ul>
+  </nav>
+</header>
+
+
+    <!-------------------------------------------HERO-------------------------------------------->
+ <section class="hero">
+        <div class="hero-overlay">
+            <h1>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</h1>
+            <h2>
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ خَاتِمِ النَّبِيِّينَ وَإِمَامِ الْمُرْسَلِينَ
+
+أَهْلًا وَسَهْلًا بِكُمْ فِي مَكْتَبَةِ الزَّيْنَبِ جَعْفَرِ مَحْمُودِ آدَمَ
+
+نَرْجُو مِنْ اللَّهِ تَعَالَى أَنْ يَجْعَلَ هَذَا الْمَوْقِعَ مَوْضِعًا لِتَحْصِيلِ الْعِلْمِ وَالنَّفْعِ لِلْمُسْلِمِينَ
+</h2>
+            <h1>Welcome to the library website (Full-Quran Section).</h1>
+            <p>
+We hope that this website will be a source of knowledge and benefit for Muslims, Insha'Allah.<br>
+A hub for Islamic knowledge and scholarship. <br>
+ Explore our collection of resources, lectures, 
+ and books to deepen your understanding of the Quran and Islamic teachings.</p>
+ <input type="search" placeholder="search here....................." class="search">
+       
+</div>
+    </section>
+
+
+
+    <section>
+
+    
+<div class="Audio-container">
+    <audio width="100%" class="audio" src="audio/Gidan_Badamasi_Season_6_EPISODE_12_Kadan_daga_Cikin_na_gobe_Alhamis._8_00_a_Arewa24_Television.(48k).mp3" controls></audio>
+    <h3>Suratul Ali-Imran</h3>
+    <p>Zainab Ja’afar Ramadan Tafseer 2025. <br> Suratul An-am</p>
+    <button class="download-btn">Download</button>
+    </div>    
+
+    
+
+    
+<div class="Audio-container">
+    <audio width="100%" class="audio" src="audio/Gidan_Badamasi_Season_6_EPISODE_12_Kadan_daga_Cikin_na_gobe_Alhamis._8_00_a_Arewa24_Television.(48k).mp3" controls></audio>
+    <h3>Suratul Ali-Imran</h3>
+    <p>Zainab Ja’afar Ramadan Tafseer 2025. <br> Suratul An-am</p>
+    <button class="download-btn">Download</button>
+    </div>    
+
+    
+
+    
+<div class="Audio-container">
+    <audio width="100%" class="audio" src="audio/Gidan_Badamasi_Season_6_EPISODE_12_Kadan_daga_Cikin_na_gobe_Alhamis._8_00_a_Arewa24_Television.(48k).mp3" controls></audio>
+    <h3>Suratul Ali-Imran</h3>
+    <p>Zainab Ja’afar Ramadan Tafseer 2025. <br> Suratul An-am</p>
+    <button class="download-btn">Download</button>
+    </div>    
+
+    
+
+    
+</section>
+
+
+<div>
+    <button  id="download-all-btn"><a href="">Download All</a></button>
+</div>
+
+
+
+        <!------//////////////////////////////Footer ///////////////////////////-->
+
+        <footer class="footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <p>001 JD.TECH Plaza Kano Nigeria</p>
+        <p>Phone: +234-8120-317268</p>
+        <p>Email: info@jd.tech.com</p>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul>
+          <li><a href="#" target="_blank">Twitter</a></li>
+          <li><a href="#" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">Whatsapp</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Important Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="                        
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="copy-developed">
+    <p>&copy; 2023 Zainab Ja'afar Mahmud Adam Library. All rights reserved  </p>
+      <p>Develop and Maintained by <a href="">JD.TECH</a></p>
+      <div class="social-media-links">
+        <a href="#" target="_blank"><i class="fa fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fa fa-instagram"></i></a>
+      </div>
+  
+  </div>
+</footer>
+
+
+<!---////////////////////////////////////JavaScrift//////////////////////////////////////////////-->
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+<script>
+  const audios = document.querySelectorAll('.audio');
+  const downloadBtns = document.querySelectorAll('.download-btn');
+
+  // Individual download buttons
+  downloadBtns.forEach((btn, index) => {
+    btn.addEventListener('click', async () => {
+      const response = await fetch(audios[index].src);
+      const blob = await response.blob();
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = `audio${index + 1}.mp3`;
+      link.click();
+    });
+  });
+
+  // Download all button
+  document.getElementById('download-all-btn').addEventListener('click', async () => {
+    const zip = new JSZip();
+    const promises = Array.from(audios).map(async (audio, index) => {
+      const response = await fetch(audio.src);
+      const blob = await response.blob();
+      zip.file(`audio${index + 1}.mp3`, blob);
+    });
+    await Promise.all(promises);
+    const content = await zip.generateAsync({ type: 'blob' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(content);
+    link.download = 'audios.zip';
+    link.click();
+  });
+</script>
+</body>
+</html>
